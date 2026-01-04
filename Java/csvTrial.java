@@ -12,6 +12,8 @@ public class csvTrial{
              System.out.println("Header: " + header);}
 			
 			 while(sc.hasNextLine()){
+				 
+				 
 				 String Line = sc.nextLine();
 				 String []values = Line.split(",");
 				 
@@ -24,7 +26,10 @@ public class csvTrial{
 					{
 						try{int num=Integer.parseInt(values[2]);
 						System.out.println("Date: "+values[0]+" City: "+values[1]+" Temperature: "+values[2]+" Humidity "+values[3]+" Status "+values[4]);
+						int max=1;
+						for()
 						}
+						
 						catch(NumberFormatException e)
 						{
 							continue;
