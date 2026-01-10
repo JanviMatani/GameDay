@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Quiz Generator</title>
+    <link rel="stylesheet" href="ai.css">
+    <script src="ai.js"defer></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>AI Quiz Generator</h1>
+
+    <div class="input-section">
+        <label><b>Upload Study Material (.txt)</b></label>
+        <input type="file" id="fileInput" accept=".txt">
+
+        <p>OR</p>
+
+        <textarea id="notes" placeholder="Paste your study material here..."></textarea>
+        <button onclick="generateQuiz()">Generate Quiz</button>
+    </div>
+
+    <div id="quiz"></div>
+
+    <div id="navigation" class="nav-buttons">
+        <button onclick="prev()">Previous</button>
+        <button onclick="next()">Next</button>
+        <button onclick="submitQuiz()">Submit</button>
+    </div>
+
+    <div id="result"></div>
+</div>
+
+
+</body>
+</html>
